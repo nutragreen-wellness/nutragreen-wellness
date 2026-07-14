@@ -1,71 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nutragreen Spirulina | Pure Algae, Real Energy</title>
-<meta name="description" content="Nutragreen Spirulina - 100% natural, vegan superfood supplement for immunity, energy and everyday wellness.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutragreen Spirulina | Pure Algae, Real Energy</title>
+  <meta name="description"
+    content="Nutragreen Spirulina - 100% natural, vegan superfood supplement for immunity, energy and everyday wellness.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- ================= LOADER ================= -->
-<div class="loader" id="loader" aria-hidden="true">
-  <svg viewBox="0 0 100 100" class="loader-spiral">
-    <path d="M50 10 C 70 10, 90 30, 90 50 C 90 75, 70 90, 45 90 C 25 90, 12 75, 12 58 C 12 44, 24 34, 38 34 C 49 34, 58 42, 58 52 C 58 60, 51 66, 44 66" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-  </svg>
-</div>
-
-<!-- ================= NAV ================= -->
-<header class="nav-wrap" id="navWrap">
-  <nav class="nav container">
-    <a href="#home" class="brand">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40"><path d="M20 4C11 4 4 11 4 20s7 16 16 16 16-7 16-16S29 4 20 4Zm0 5c1.5 4 4 6.5 8 8-4 1.5-6.5 4-8 8-1.5-4-4-6.5-8-8 4-1.5 6.5-4 8-8Z" fill="currentColor"/></svg>
-      </span>
-      <span class="brand-text">Nutragreen<em>Spirulina</em></span>
-    </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home" class="nav-link active-link" data-nav>Home</a></li>
-      <li><a href="#about" class="nav-link" data-nav>About Us</a></li>
-      <li><a href="#products" class="nav-link" data-nav>Products</a></li>
-      <li><a href="#reviews" class="nav-link" data-nav>Reviews</a></li>
-      <li><a href="#inquiry" class="nav-link cta-link" data-nav>Inquiry</a></li>
-    </ul>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-</header>
-
-<!-- ================= HOME / HERO ================= -->
-<section class="hero" id="home">
-  <div class="hero-blobs" aria-hidden="true">
-    <svg class="blob blob-1" viewBox="0 0 200 200"><path fill="currentColor" d="M45.6,-58.3C58.4,-49.6,67.2,-33.9,71.1,-16.9C75,0.1,74,18.4,66.2,32.9C58.4,47.4,43.8,58.1,27.3,64.7C10.8,71.3,-7.6,73.8,-24.6,69.1C-41.6,64.4,-57.2,52.5,-65.6,36.9C-74,21.3,-75.2,2,-70.8,-15.2C-66.4,-32.4,-56.4,-47.5,-43,-56.4C-29.6,-65.3,-14.8,-68,1.7,-70.1C18.2,-72.2,32.8,-67,45.6,-58.3Z" transform="translate(100 100)"/></svg>
-    <svg class="blob blob-2" viewBox="0 0 200 200"><path fill="currentColor" d="M39.6,-51.1C50.4,-45.3,57.7,-32.6,62.6,-18.4C67.5,-4.2,70,11.5,65.3,25C60.5,38.5,48.5,49.7,34.8,56.9C21.1,64,5.6,67,-10.5,66.1C-26.6,65.1,-43.3,60.2,-54.6,49.3C-65.9,38.4,-71.8,21.5,-72.1,4.5C-72.4,-12.5,-67.1,-29.5,-56.4,-41.9C-45.7,-54.4,-29.6,-62.3,-13.1,-64.1C3.4,-66,20.7,-56.9,39.6,-51.1Z" transform="translate(100 100)"/></svg>
-    <div class="particles" id="particles"></div>
+  <!-- ================= LOADER ================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <svg viewBox="0 0 100 100" class="loader-spiral">
+      <path
+        d="M50 10 C 70 10, 90 30, 90 50 C 90 75, 70 90, 45 90 C 25 90, 12 75, 12 58 C 12 44, 24 34, 38 34 C 49 34, 58 42, 58 52 C 58 60, 51 66, 44 66"
+        fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+    </svg>
   </div>
-  <div class="container hero-grid">
-    <div class="hero-copy" data-reveal>
-      <span class="eyebrow">100% Natural Superfood</span>
-      <h1 class="hero-title">Pure algae.<br>Real energy.<br><span class="ink-underline">Everyday wellness.</span></h1>
-      <ul class="hero-points">
-        <li>100% natural &amp; pure spirulina</li>
-        <li>Vegan and gluten-free</li>
-        <li>No artificial colours or preservatives</li>
-        <li>Trusted by health-conscious families</li>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav-wrap" id="navWrap">
+    <nav class="nav container">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40">
+            <path
+              d="M20 4C11 4 4 11 4 20s7 16 16 16 16-7 16-16S29 4 20 4Zm0 5c1.5 4 4 6.5 8 8-4 1.5-6.5 4-8 8-1.5-4-4-6.5-8-8 4-1.5 6.5-4 8-8Z"
+              fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">Nutragreen<em>Spirulina</em></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active-link" data-nav>Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav>About Us</a></li>
+        <li><a href="#products" class="nav-link" data-nav>Products</a></li>
+        <li><a href="#reviews" class="nav-link" data-nav>Reviews</a></li>
+        <li><a href="#inquiry" class="nav-link cta-link" data-nav>Inquiry</a></li>
       </ul>
-      <div class="hero-cta">
-        <a href="#products" class="btn btn-primary">Explore Products</a>
-        <a href="#inquiry" class="btn btn-ghost">Send an Inquiry</a>
-      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ================= HOME / HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero-blobs" aria-hidden="true">
+      <svg class="blob blob-1" viewBox="0 0 200 200">
+        <path fill="currentColor"
+          d="M45.6,-58.3C58.4,-49.6,67.2,-33.9,71.1,-16.9C75,0.1,74,18.4,66.2,32.9C58.4,47.4,43.8,58.1,27.3,64.7C10.8,71.3,-7.6,73.8,-24.6,69.1C-41.6,64.4,-57.2,52.5,-65.6,36.9C-74,21.3,-75.2,2,-70.8,-15.2C-66.4,-32.4,-56.4,-47.5,-43,-56.4C-29.6,-65.3,-14.8,-68,1.7,-70.1C18.2,-72.2,32.8,-67,45.6,-58.3Z"
+          transform="translate(100 100)" />
+      </svg>
+      <svg class="blob blob-2" viewBox="0 0 200 200">
+        <path fill="currentColor"
+          d="M39.6,-51.1C50.4,-45.3,57.7,-32.6,62.6,-18.4C67.5,-4.2,70,11.5,65.3,25C60.5,38.5,48.5,49.7,34.8,56.9C21.1,64,5.6,67,-10.5,66.1C-26.6,65.1,-43.3,60.2,-54.6,49.3C-65.9,38.4,-71.8,21.5,-72.1,4.5C-72.4,-12.5,-67.1,-29.5,-56.4,-41.9C-45.7,-54.4,-29.6,-62.3,-13.1,-64.1C3.4,-66,20.7,-56.9,39.6,-51.1Z"
+          transform="translate(100 100)" />
+      </svg>
+      <div class="particles" id="particles"></div>
     </div>
-    <div class="hero-visual" data-reveal>
-      <div class="tablet-jar">
-        <img src="nutragreen-spirulina-tablets.png">
-        <!-- <svg viewBox="0 0 220 300" class="jar-svg">
+    <div class="container hero-grid">
+      <div class="hero-copy" data-reveal>
+        <span class="eyebrow">100% Natural Superfood</span>
+        <h1 class="hero-title">Pure algae.<br>Real energy.<br><span class="ink-underline">Everyday wellness.</span></h1>
+        <ul class="hero-points">
+          <li>100% natural &amp; pure spirulina</li>
+          <li>Vegan and gluten-free</li>
+          <li>No artificial colours or preservatives</li>
+          <li>Trusted by health-conscious families</li>
+        </ul>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">Explore Products</a>
+          <a href="#inquiry" class="btn btn-ghost">Send an Inquiry</a>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <div class="tablet-jar">
+          <img src="images/nutragreen-spirulina-tablets.png">
+          <!-- <svg viewBox="0 0 220 300" class="jar-svg">
           <ellipse cx="110" cy="270" rx="70" ry="16" class="jar-shadow"/>
           <rect x="50" y="60" width="120" height="190" rx="26" class="jar-body"/>
           <rect x="50" y="60" width="120" height="70" rx="26" class="jar-fill"/>
@@ -77,523 +96,669 @@
           <circle class="tab" cx="80" cy="175" r="8"/>
           <text x="110" y="100" text-anchor="middle" class="jar-label">SPIRULINA</text>
         </svg> -->
-      </div>
-      <div class="stat-chip chip-1"><strong>100%</strong><span>Vegan</span></div>
-      <div class="stat-chip chip-2"><strong>4.8/5</strong><span>Average rating</span></div>
-    </div>
-  </div>
-  <svg class="wave-divider" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,40 C240,90 480,0 720,30 C960,60 1200,10 1440,45 L1440,90 L0,90 Z" fill="currentColor"/></svg>
-</section>
-
-<!-- ================= HIGHLIGHT STRIP ================= -->
-<section class="strip">
-  <div class="container strip-track" data-reveal>
-    <div class="strip-item"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8 6 5 10 5 14a7 7 0 0 0 14 0c0-4-3-8-7-12Z"/></svg><span>100% Natural</span></div>
-    <div class="strip-item"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3 3 8v8l9 5 9-5V8Z"/></svg><span>Vegan</span></div>
-    <div class="strip-item"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 12h16M4 6h16M4 18h16"/></svg><span>Gluten-Free</span></div>
-    <div class="strip-item"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 2 22h20Z"/></svg><span>No Preservatives</span></div>
-    <div class="strip-item"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7-4.6-9.5-9C.5 8 2 4 6 4c2.4 0 4 1.7 6 4 2-2.3 3.6-4 6-4 4 0 5.5 4 3.5 8-2.5 4.4-9.5 9-9.5 9Z"/></svg><span>Immunity Support</span></div>
-    <div class="strip-item"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 3 14h7l-1 8 11-14h-7Z"/></svg><span>Energy Boost</span></div>
-  </div>
-</section>
-
-<!-- ================= ABOUT ================= -->
-<section class="section about" id="about">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">About Us</span>
-      <h2>A natural path to better health</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-copy" data-reveal>
-        <ul class="check-list">
-          <li>Nutragreen Spirulina is a trusted wellness brand.</li>
-          <li>We deliver 100% natural, algae-based superfood.</li>
-          <li>Rich in plant protein, vitamins, minerals and antioxidants.</li>
-          <li>Grown and processed under strict quality control.</li>
-          <li>Vegan, gluten-free and cholesterol-free.</li>
-          <li>Our mission: safe, pure nutrition for every family.</li>
-        </ul>
-      </div>
-      <div class="about-stats" data-reveal>
-        <div class="stat-box">
-          <span class="stat-num" data-count="100">0</span><span class="stat-suffix">%</span>
-          <p>Hygenic</p>
         </div>
-        <div class="stat-box">
-          <span class="stat-num" data-count="100">0</span><span class="stat-suffix">%</span>
-          <p>Natural ingredients</p>
-        </div>
-        <div class="stat-box">
-          <span class="stat-num" data-count="10">0</span><span class="stat-suffix">+</span>
-          <p>Wellness benefits</p>
-        </div>
-        <div class="stat-box">
-          <span class="stat-num" data-count="4">0</span><span class="stat-suffix">.8</span>
-          <p>Average rating</p>
-        </div>
+        <div class="stat-chip chip-1"><strong>100%</strong><span>Vegan</span></div>
+        <div class="stat-chip chip-2"><strong>4.8/5</strong><span>Average rating</span></div>
       </div>
     </div>
+    <svg class="wave-divider" viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,40 C240,90 480,0 720,30 C960,60 1200,10 1440,45 L1440,90 L0,90 Z" fill="currentColor" />
+    </svg>
+  </section>
 
-    <div class="equivalence" data-reveal>
-      <h3>Just 1 gram of Nutragreen Spirulina gives you</h3>
-      <div class="equiv-grid">
-        <div class="equiv-card"><span class="equiv-icon">🥚</span><strong>Amino Acids</strong><p>Equal to 1 egg</p></div>
-        <div class="equiv-card"><span class="equiv-icon">🥕</span><strong>Vitamin A</strong><p>Equal to 25g carrots</p></div>
-        <div class="equiv-card"><span class="equiv-icon">🥛</span><strong>Calcium</strong><p>Equal to 1 glass of milk</p></div>
-        <div class="equiv-card"><span class="equiv-icon">🥬</span><strong>Iron</strong><p>Equal to 60g spinach</p></div>
-        <div class="equiv-card"><span class="equiv-icon">🍌</span><strong>Potassium</strong><p>Equal to 1 banana</p></div>
-        <div class="equiv-card"><span class="equiv-icon">💊</span><strong>Vitamins B, E, Zinc</strong><p>And many more nutrients</p></div>
-      </div>
+  <!-- ================= HIGHLIGHT STRIP ================= -->
+  <section class="strip">
+    <div class="container strip-track" data-reveal>
+      <div class="strip-item"><svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M12 2C8 6 5 10 5 14a7 7 0 0 0 14 0c0-4-3-8-7-12Z" />
+        </svg><span>100% Natural</span></div>
+      <div class="strip-item"><svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M12 3 3 8v8l9 5 9-5V8Z" />
+        </svg><span>Vegan</span></div>
+      <div class="strip-item"><svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M4 12h16M4 6h16M4 18h16" />
+        </svg><span>Gluten-Free</span></div>
+      <div class="strip-item"><svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M12 2 2 22h20Z" />
+        </svg><span>No Preservatives</span></div>
+      <div class="strip-item"><svg viewBox="0 0 24 24">
+          <path fill="currentColor"
+            d="M12 21s-7-4.6-9.5-9C.5 8 2 4 6 4c2.4 0 4 1.7 6 4 2-2.3 3.6-4 6-4 4 0 5.5 4 3.5 8-2.5 4.4-9.5 9-9.5 9Z" />
+        </svg><span>Immunity Support</span></div>
+      <div class="strip-item"><svg viewBox="0 0 24 24">
+          <path fill="currentColor" d="M13 2 3 14h7l-1 8 11-14h-7Z" />
+        </svg><span>Energy Boost</span></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= HEALTH BENEFITS (info only, no enquire) ================= -->
-<section class="section benefits" id="benefits">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Why Spirulina</span>
-      <h2>Made for every part of your wellness</h2>
-      <p class="section-sub">One superfood, many everyday benefits.</p>
-    </div>
-    <div class="benefit-grid">
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-1"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 6v6c0 5 3.4 9 8 10 4.6-1 8-5 8-10V6Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Immunity Support</h3>
-          <p>Antioxidants help strengthen natural defence.</p>
-        </div>
+  <!-- ================= ABOUT ================= -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">About Us</span>
+        <h2>A natural path to better health</h2>
       </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-2"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 3 14h7l-1 8 11-14h-7Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Energy &amp; Stamina</h3>
-          <p>Reduces fatigue and boosts natural vitality.</p>
-        </div>
-      </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-3"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C9 6 6 11 6 15a6 6 0 0 0 12 0c0-4-3-9-6-13Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Detox Support</h3>
-          <p>Helps the body flush out toxins naturally.</p>
-        </div>
-      </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-4"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7-4.6-9.5-9C.5 8 2 4 6 4c2.4 0 4 1.7 6 4 2-2.3 3.6-4 6-4 4 0 5.5 4 3.5 8-2.5 4.4-9.5 9-9.5 9Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Heart Health</h3>
-          <p>Supports healthy heart function and circulation.</p>
-        </div>
-      </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-5"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M9 2a5 5 0 0 0-5 5c0 1 .3 1.9.8 2.6A4 4 0 0 0 4 13a4 4 0 0 0 4 4h1v3h6v-3h1a4 4 0 0 0 4-4 4 4 0 0 0-.8-3.4c.5-.7.8-1.6.8-2.6a5 5 0 0 0-5-5 5 5 0 0 0-3 1 5 5 0 0 0-3-1Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Brain Health</h3>
-          <p>Improves focus, memory and mental clarity.</p>
-        </div>
-      </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-6"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 14c2-4 4-6 4-9 2 0 3 1 3 3 2-1 4-1 6 1 2 2 3 5 1 7-1 1-3 1-4 0-2 3-6 4-10-2Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Muscle Nutrition</h3>
-          <p>Plant protein supports muscle repair and growth.</p>
-        </div>
-      </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-7"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c4 3 7 6 7 10a7 7 0 0 1-14 0c0-4 3-7 7-10Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Skin, Hair &amp; Nails</h3>
-          <p>Natural antioxidants support a healthy glow.</p>
-        </div>
-      </div>
-
-      <div class="benefit-card" data-reveal>
-        <div class="benefit-photo photo-8"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9h-9Z"/></svg></div>
-        <div class="benefit-info">
-          <h3>Weight Management</h3>
-          <p>Nutrient-dense, low-calorie daily support.</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= PRODUCTS ================= -->
-<section class="section products" id="products">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Product Info</span>
-      <h2>Our Spirulina Range</h2>
-      <p class="section-sub">Real product details. Enquire directly on WhatsApp.</p>
-    </div>
-    <div class="product-grid">
-
-      <article class="product-card" data-reveal data-product="Nutragreen Spirulina Tablets">
-        <div class="p-photo">
-          <svg viewBox="0 0 220 220" class="p-photo-svg">
-            <ellipse cx="110" cy="196" rx="60" ry="12" class="jar-shadow"/>
-            <rect x="55" y="46" width="110" height="150" rx="22" class="jar-body"/>
-            <rect x="55" y="46" width="110" height="52" rx="22" class="jar-fill"/>
-            <rect x="72" y="22" width="76" height="30" rx="9" class="jar-lid"/>
-            <circle class="tab" cx="88" cy="125" r="7"/><circle class="tab" cx="115" cy="140" r="7"/>
-            <circle class="tab" cx="102" cy="158" r="7"/><circle class="tab" cx="130" cy="118" r="7"/>
-            <circle class="tab" cx="78" cy="150" r="7"/><circle class="tab" cx="140" cy="150" r="7"/>
-          </svg>
-        </div>
-        <div class="p-body">
-          <h3>Spirulina Tablets</h3>
-          <p class="p-info">Compressed, pure spirulina tablets for easy, taste-free daily intake.</p>
-          <div class="p-nutrition">
-            <span class="p-nutrition-title">Nutrition (per 100g)</span>
-            <ul>
-              <li><span>Protein</span><b>60 g</b></li>
-              <li><span>Carbohydrates</span><b>20 g</b></li>
-              <li><span>Energy</span><b>290 kcal</b></li>
-              <li><span>Calcium</span><b>150 mg</b></li>
-              <li><span>Iron</span><b>28 mg</b></li>
-            </ul>
-          </div>
-          <ul class="p-benefits">
-            <li>Boosts immunity</li>
-            <li>Improves daily energy</li>
-            <li>Supports muscle repair</li>
-            <li>Rich in antioxidants</li>
+      <div class="about-grid">
+        <div class="about-copy" data-reveal>
+          <ul class="check-list">
+            <li>Nutragreen Spirulina is a trusted wellness brand.</li>
+            <li>We deliver 100% natural, algae-based superfood.</li>
+            <li>Rich in plant protein, vitamins, minerals and antioxidants.</li>
+            <li>Grown and processed under strict quality control.</li>
+            <li>Vegan, gluten-free and cholesterol-free.</li>
+            <li>Our mission: safe, pure nutrition for every family.</li>
           </ul>
-          <div class="star-rating" data-product="Nutragreen Spirulina Tablets" role="radiogroup" aria-label="Rate Spirulina Tablets">
-            <button class="star" data-value="1" aria-label="1 star">★</button>
-            <button class="star" data-value="2" aria-label="2 stars">★</button>
-            <button class="star" data-value="3" aria-label="3 stars">★</button>
-            <button class="star" data-value="4" aria-label="4 stars">★</button>
-            <button class="star" data-value="5" aria-label="5 stars">★</button>
-            <span class="rating-msg"></span>
+        </div>
+        <div class="about-stats" data-reveal>
+          <div class="stat-box">
+            <span class="stat-num" data-count="100">0</span><span class="stat-suffix">%</span>
+            <p>Hygenic</p>
           </div>
-          <button class="p-enquire" data-product="Nutragreen Spirulina Tablets">Enquire on WhatsApp</button>
+          <div class="stat-box">
+            <span class="stat-num" data-count="100">0</span><span class="stat-suffix">%</span>
+            <p>Natural ingredients</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-count="10">0</span><span class="stat-suffix">+</span>
+            <p>Wellness benefits</p>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" data-count="4">0</span><span class="stat-suffix">.8</span>
+            <p>Average rating</p>
+          </div>
         </div>
-      </article>
+      </div>
 
-      <article class="product-card" data-reveal data-product="Nutragreen Spirulina Powder">
-        <div class="p-photo">
-          <svg viewBox="0 0 220 220" class="p-photo-svg">
-            <ellipse cx="110" cy="196" rx="60" ry="12" class="jar-shadow"/>
-            <rect x="55" y="46" width="110" height="150" rx="22" class="jar-body"/>
-            <rect x="55" y="46" width="110" height="118" rx="22" class="jar-fill jar-fill-powder"/>
-            <rect x="72" y="22" width="76" height="30" rx="9" class="jar-lid"/>
-          </svg>
+      <div class="equivalence" data-reveal>
+        <h3>Just 1 gram of Nutragreen Spirulina gives you</h3>
+        <div class="equiv-grid">
+          <div class="equiv-card"><span class="equiv-icon">🥚</span><strong>Amino Acids</strong>
+            <p>Equal to 1 egg</p>
+          </div>
+          <div class="equiv-card"><span class="equiv-icon">🥕</span><strong>Vitamin A</strong>
+            <p>Equal to 25g carrots</p>
+          </div>
+          <div class="equiv-card"><span class="equiv-icon">🥛</span><strong>Calcium</strong>
+            <p>Equal to 1 glass of milk</p>
+          </div>
+          <div class="equiv-card"><span class="equiv-icon">🥬</span><strong>Iron</strong>
+            <p>Equal to 60g spinach</p>
+          </div>
+          <div class="equiv-card"><span class="equiv-icon">🍌</span><strong>Potassium</strong>
+            <p>Equal to 1 banana</p>
+          </div>
+          <div class="equiv-card"><span class="equiv-icon">💊</span><strong>Vitamins B, E, Zinc</strong>
+            <p>And many more nutrients</p>
+          </div>
         </div>
-        <div class="p-body">
-          <h3>Spirulina Powder</h3>
-          <p class="p-info">100% natural, dried and ground spirulina powder. Mix into juice, water or smoothies.</p>
-          <div class="p-nutrition">
-            <span class="p-nutrition-title">Nutrition (per 100g)</span>
-            <ul>
-              <li><span>Protein</span><b>57 g</b></li>
-              <li><span>Carbohydrates</span><b>24 g</b></li>
-              <li><span>Energy</span><b>295 kcal</b></li>
-              <li><span>Calcium</span><b>120 mg</b></li>
-              <li><span>Iron</span><b>28 mg</b></li>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= HEALTH BENEFITS (info only, no enquire) ================= -->
+  <section class="section benefits" id="benefits">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Why Spirulina</span>
+        <h2>Made for every part of your wellness</h2>
+        <p class="section-sub">One superfood, many everyday benefits.</p>
+      </div>
+      <div class="benefit-grid">
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/immunity.png" alt="Immunity Support" loading="lazy">
+            <span class="benefit-tag">01</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Immunity Support</h3>
+            <p>Antioxidants help strengthen natural defence.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/energy.png" alt="Energy &amp; Stamina" loading="lazy">
+            <span class="benefit-tag">02</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Energy &amp; Stamina</h3>
+            <p>Reduces fatigue and boosts natural vitality.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/detox.png" alt="Detox Support" loading="lazy">
+            <span class="benefit-tag">03</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Detox Support</h3>
+            <p>Helps the body flush out toxins naturally</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/heart.png" alt="Heart Health" loading="lazy">
+            <span class="benefit-tag">04</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Heart Health</h3>
+            <p>Supports healthy heart function and circulation.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/brain.png" alt="Brain Health" loading="lazy">
+            <span class="benefit-tag">05</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Brain Health</h3>
+            <p>Improves focus, memory and mental clarity.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/muscle.png" alt="Muscle Nutrition" loading="lazy">
+            <span class="benefit-tag">06</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Muscle Nutrition</h3>
+            <p>Plant protein supports muscle repair and growth.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/skin.png" alt="Skin, Hair &amp; Nails" loading="lazy">
+            <span class="benefit-tag">07</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Skin, Hair &amp; Nails</h3>
+            <p>Natural antioxidants support a healthy glow.</p>
+          </div>
+        </div>
+
+        <div class="benefit-card" data-reveal>
+          <div class="benefit-photo">
+            <img src="images/benefits/weight.png" alt="Weight Management" loading="lazy">
+            <span class="benefit-tag">08</span>
+          </div>
+          <div class="benefit-info">
+            <h3>Weight Management</h3>
+            <p>Nutrient-dense, low-calorie daily support.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= PRODUCTS ================= -->
+  <section class="section products" id="products">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Product Info</span>
+        <h2>Our Spirulina Range</h2>
+        <p class="section-sub">Real product details. Enquire directly on WhatsApp.</p>
+      </div>
+      <div class="product-grid">
+
+        <article class="product-card" data-reveal data-product="Nutragreen Spirulina Tablets">
+          <div class="p-photo">
+            <svg viewBox="0 0 220 220" class="p-photo-svg">
+              <ellipse cx="110" cy="196" rx="60" ry="12" class="jar-shadow" />
+              <rect x="55" y="46" width="110" height="150" rx="22" class="jar-body" />
+              <rect x="55" y="46" width="110" height="52" rx="22" class="jar-fill" />
+              <rect x="72" y="22" width="76" height="30" rx="9" class="jar-lid" />
+              <circle class="tab" cx="88" cy="125" r="7" />
+              <circle class="tab" cx="115" cy="140" r="7" />
+              <circle class="tab" cx="102" cy="158" r="7" />
+              <circle class="tab" cx="130" cy="118" r="7" />
+              <circle class="tab" cx="78" cy="150" r="7" />
+              <circle class="tab" cx="140" cy="150" r="7" />
+            </svg>
+          </div>
+          <div class="p-body">
+            <h3>Spirulina Tablets</h3>
+            <p class="p-info">Compressed, pure spirulina tablets for easy, taste-free daily intake.</p>
+            <div class="p-nutrition">
+              <span class="p-nutrition-title">Nutrition (per 100g)</span>
+              <ul>
+                <li><span>Protein</span><b>60 g</b></li>
+                <li><span>Carbohydrates</span><b>20 g</b></li>
+                <li><span>Energy</span><b>290 kcal</b></li>
+                <li><span>Calcium</span><b>150 mg</b></li>
+                <li><span>Iron</span><b>28 mg</b></li>
+              </ul>
+            </div>
+            <ul class="p-benefits">
+              <li>Boosts immunity</li>
+              <li>Improves daily energy</li>
+              <li>Supports muscle repair</li>
+              <li>Rich in antioxidants</li>
             </ul>
+            <div class="star-rating" data-product="Nutragreen Spirulina Tablets" role="radiogroup"
+              aria-label="Rate Spirulina Tablets">
+              <button class="star" data-value="1" aria-label="1 star">★</button>
+              <button class="star" data-value="2" aria-label="2 stars">★</button>
+              <button class="star" data-value="3" aria-label="3 stars">★</button>
+              <button class="star" data-value="4" aria-label="4 stars">★</button>
+              <button class="star" data-value="5" aria-label="5 stars">★</button>
+              <span class="rating-msg"></span>
+            </div>
+            <button class="p-enquire" data-product="Nutragreen Spirulina Tablets">Enquire on WhatsApp</button>
           </div>
-          <ul class="p-benefits">
-            <li>Full-spectrum daily nutrition</li>
-            <li>Easy to mix into any diet</li>
-            <li>Supports detox &amp; digestion</li>
-            <li>Great for smoothies &amp; shakes</li>
-          </ul>
-          <div class="star-rating" data-product="Nutragreen Spirulina Powder" role="radiogroup" aria-label="Rate Spirulina Powder">
-            <button class="star" data-value="1" aria-label="1 star">★</button>
-            <button class="star" data-value="2" aria-label="2 stars">★</button>
-            <button class="star" data-value="3" aria-label="3 stars">★</button>
-            <button class="star" data-value="4" aria-label="4 stars">★</button>
-            <button class="star" data-value="5" aria-label="5 stars">★</button>
-            <span class="rating-msg"></span>
-          </div>
-          <button class="p-enquire" data-product="Nutragreen Spirulina Powder">Enquire on WhatsApp</button>
-        </div>
-      </article>
+        </article>
 
-      <article class="product-card" data-reveal data-product="Nutragreen Spirulina Capsules">
-        <div class="p-photo">
-          <svg viewBox="0 0 220 220" class="p-photo-svg">
-            <ellipse cx="110" cy="196" rx="60" ry="12" class="jar-shadow"/>
-            <rect x="55" y="46" width="110" height="150" rx="22" class="jar-body"/>
-            <rect x="55" y="46" width="110" height="52" rx="22" class="jar-fill"/>
-            <rect x="72" y="22" width="76" height="30" rx="9" class="jar-lid"/>
-            <rect class="capsule" x="80" y="118" width="26" height="12" rx="6"/>
-            <rect class="capsule" x="112" y="140" width="26" height="12" rx="6"/>
-            <rect class="capsule" x="88" y="160" width="26" height="12" rx="6" transform="rotate(20 101 166)"/>
-            <rect class="capsule" x="120" y="118" width="26" height="12" rx="6" transform="rotate(-15 133 124)"/>
-          </svg>
-        </div>
-        <div class="p-body">
-          <h3>Spirulina Capsules</h3>
-          <p class="p-info">Easy-swallow capsules with standardised potency. Ideal for busy, on-the-go days.</p>
-          <div class="p-nutrition">
-            <span class="p-nutrition-title">Nutrition (per 2 capsules)</span>
-            <ul>
-              <li><span>Protein</span><b>0.5 g</b></li>
-              <li><span>Calcium</span><b>10 mg</b></li>
-              <li><span>Iron</span><b>1 mg</b></li>
-              <li><span>Energy</span><b>3 kcal</b></li>
+        <article class="product-card" data-reveal data-product="Nutragreen Spirulina Powder">
+          <div class="p-photo">
+            <svg viewBox="0 0 220 220" class="p-photo-svg">
+              <ellipse cx="110" cy="196" rx="60" ry="12" class="jar-shadow" />
+              <rect x="55" y="46" width="110" height="150" rx="22" class="jar-body" />
+              <rect x="55" y="46" width="110" height="118" rx="22" class="jar-fill jar-fill-powder" />
+              <rect x="72" y="22" width="76" height="30" rx="9" class="jar-lid" />
+            </svg>
+          </div>
+          <div class="p-body">
+            <h3>Spirulina Powder</h3>
+            <p class="p-info">100% natural, dried and ground spirulina powder. Mix into juice, water or smoothies.</p>
+            <div class="p-nutrition">
+              <span class="p-nutrition-title">Nutrition (per 100g)</span>
+              <ul>
+                <li><span>Protein</span><b>57 g</b></li>
+                <li><span>Carbohydrates</span><b>24 g</b></li>
+                <li><span>Energy</span><b>295 kcal</b></li>
+                <li><span>Calcium</span><b>120 mg</b></li>
+                <li><span>Iron</span><b>28 mg</b></li>
+              </ul>
+            </div>
+            <ul class="p-benefits">
+              <li>Full-spectrum daily nutrition</li>
+              <li>Easy to mix into any diet</li>
+              <li>Supports detox &amp; digestion</li>
+              <li>Great for smoothies &amp; shakes</li>
             </ul>
+            <div class="star-rating" data-product="Nutragreen Spirulina Powder" role="radiogroup"
+              aria-label="Rate Spirulina Powder">
+              <button class="star" data-value="1" aria-label="1 star">★</button>
+              <button class="star" data-value="2" aria-label="2 stars">★</button>
+              <button class="star" data-value="3" aria-label="3 stars">★</button>
+              <button class="star" data-value="4" aria-label="4 stars">★</button>
+              <button class="star" data-value="5" aria-label="5 stars">★</button>
+              <span class="rating-msg"></span>
+            </div>
+            <button class="p-enquire" data-product="Nutragreen Spirulina Powder">Enquire on WhatsApp</button>
           </div>
-          <ul class="p-benefits">
-            <li>No taste, no mixing</li>
-            <li>Travel-friendly dosing</li>
-            <li>Supports heart health</li>
-            <li>Consistent daily potency</li>
-          </ul>
-          <div class="star-rating" data-product="Nutragreen Spirulina Capsules" role="radiogroup" aria-label="Rate Spirulina Capsules">
-            <button class="star" data-value="1" aria-label="1 star">★</button>
-            <button class="star" data-value="2" aria-label="2 stars">★</button>
-            <button class="star" data-value="3" aria-label="3 stars">★</button>
-            <button class="star" data-value="4" aria-label="4 stars">★</button>
-            <button class="star" data-value="5" aria-label="5 stars">★</button>
-            <span class="rating-msg"></span>
-          </div>
-          <button class="p-enquire" data-product="Nutragreen Spirulina Capsules">Enquire on WhatsApp</button>
-        </div>
-      </article>
+        </article>
 
-      <article class="product-card" data-reveal data-product="Nutragreen Family Wellness Pack">
-        <div class="p-photo">
-          <svg viewBox="0 0 220 220" class="p-photo-svg">
-            <ellipse cx="110" cy="196" rx="70" ry="12" class="jar-shadow"/>
-            <rect x="38" y="70" width="70" height="126" rx="18" class="jar-body"/>
-            <rect x="38" y="70" width="70" height="46" rx="18" class="jar-fill"/>
-            <rect x="112" y="46" width="70" height="150" rx="18" class="jar-body"/>
-            <rect x="112" y="46" width="70" height="100" rx="18" class="jar-fill jar-fill-powder"/>
-          </svg>
-        </div>
-        <div class="p-body">
-          <h3>Family Wellness Pack</h3>
-          <p class="p-info">A combo of tablets and powder, sized for the whole family's everyday nutrition.</p>
-          <div class="p-nutrition">
-            <span class="p-nutrition-title">Nutrition (per 100g, blended)</span>
-            <ul>
-              <li><span>Protein</span><b>58 g</b></li>
-              <li><span>Carbohydrates</span><b>22 g</b></li>
-              <li><span>Energy</span><b>292 kcal</b></li>
-              <li><span>Calcium</span><b>135 mg</b></li>
+        <article class="product-card" data-reveal data-product="Nutragreen Spirulina Capsules">
+          <div class="p-photo">
+            <svg viewBox="0 0 220 220" class="p-photo-svg">
+              <ellipse cx="110" cy="196" rx="60" ry="12" class="jar-shadow" />
+              <rect x="55" y="46" width="110" height="150" rx="22" class="jar-body" />
+              <rect x="55" y="46" width="110" height="52" rx="22" class="jar-fill" />
+              <rect x="72" y="22" width="76" height="30" rx="9" class="jar-lid" />
+              <rect class="capsule" x="80" y="118" width="26" height="12" rx="6" />
+              <rect class="capsule" x="112" y="140" width="26" height="12" rx="6" />
+              <rect class="capsule" x="88" y="160" width="26" height="12" rx="6" transform="rotate(20 101 166)" />
+              <rect class="capsule" x="120" y="118" width="26" height="12" rx="6" transform="rotate(-15 133 124)" />
+            </svg>
+          </div>
+          <div class="p-body">
+            <h3>Spirulina Capsules</h3>
+            <p class="p-info">Easy-swallow capsules with standardised potency. Ideal for busy, on-the-go days.</p>
+            <div class="p-nutrition">
+              <span class="p-nutrition-title">Nutrition (per 2 capsules)</span>
+              <ul>
+                <li><span>Protein</span><b>0.5 g</b></li>
+                <li><span>Calcium</span><b>10 mg</b></li>
+                <li><span>Iron</span><b>1 mg</b></li>
+                <li><span>Energy</span><b>3 kcal</b></li>
+              </ul>
+            </div>
+            <ul class="p-benefits">
+              <li>No taste, no mixing</li>
+              <li>Travel-friendly dosing</li>
+              <li>Supports heart health</li>
+              <li>Consistent daily potency</li>
             </ul>
+            <div class="star-rating" data-product="Nutragreen Spirulina Capsules" role="radiogroup"
+              aria-label="Rate Spirulina Capsules">
+              <button class="star" data-value="1" aria-label="1 star">★</button>
+              <button class="star" data-value="2" aria-label="2 stars">★</button>
+              <button class="star" data-value="3" aria-label="3 stars">★</button>
+              <button class="star" data-value="4" aria-label="4 stars">★</button>
+              <button class="star" data-value="5" aria-label="5 stars">★</button>
+              <span class="rating-msg"></span>
+            </div>
+            <button class="p-enquire" data-product="Nutragreen Spirulina Capsules">Enquire on WhatsApp</button>
           </div>
-          <ul class="p-benefits">
-            <li>One pack, whole family</li>
-            <li>Flexible tablet or powder use</li>
-            <li>Supports growing kids &amp; seniors</li>
-            <li>Great value for daily use</li>
+        </article>
+
+        <article class="product-card" data-reveal data-product="Nutragreen Family Wellness Pack">
+          <div class="p-photo">
+            <svg viewBox="0 0 220 220" class="p-photo-svg">
+              <ellipse cx="110" cy="196" rx="70" ry="12" class="jar-shadow" />
+              <rect x="38" y="70" width="70" height="126" rx="18" class="jar-body" />
+              <rect x="38" y="70" width="70" height="46" rx="18" class="jar-fill" />
+              <rect x="112" y="46" width="70" height="150" rx="18" class="jar-body" />
+              <rect x="112" y="46" width="70" height="100" rx="18" class="jar-fill jar-fill-powder" />
+            </svg>
+          </div>
+          <div class="p-body">
+            <h3>Family Wellness Pack</h3>
+            <p class="p-info">A combo of tablets and powder, sized for the whole family's everyday nutrition.</p>
+            <div class="p-nutrition">
+              <span class="p-nutrition-title">Nutrition (per 100g, blended)</span>
+              <ul>
+                <li><span>Protein</span><b>58 g</b></li>
+                <li><span>Carbohydrates</span><b>22 g</b></li>
+                <li><span>Energy</span><b>292 kcal</b></li>
+                <li><span>Calcium</span><b>135 mg</b></li>
+              </ul>
+            </div>
+            <ul class="p-benefits">
+              <li>One pack, whole family</li>
+              <li>Flexible tablet or powder use</li>
+              <li>Supports growing kids &amp; seniors</li>
+              <li>Great value for daily use</li>
+            </ul>
+            <div class="star-rating" data-product="Nutragreen Family Wellness Pack" role="radiogroup"
+              aria-label="Rate Family Wellness Pack">
+              <button class="star" data-value="1" aria-label="1 star">★</button>
+              <button class="star" data-value="2" aria-label="2 stars">★</button>
+              <button class="star" data-value="3" aria-label="3 stars">★</button>
+              <button class="star" data-value="4" aria-label="4 stars">★</button>
+              <button class="star" data-value="5" aria-label="5 stars">★</button>
+              <span class="rating-msg"></span>
+            </div>
+            <button class="p-enquire" data-product="Nutragreen Family Wellness Pack">Enquire on WhatsApp</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KEY FEATURES & BENEFITS ================= -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Specifications</span>
+        <h2>Key Features and Benefits</h2>
+      </div>
+      <div class="feature-grid">
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">🧬</div>
+          <h3>Product Composition</h3>
+          <span class="feature-rule"></span>
+          <ul class="feature-list">
+            <li><span class="fcheck">✔</span><span><b>Strength:</b> Made with pure and authentic Spirulina powder,
+                cultivated in a pristine, pollution-free environment.</span></li>
+            <li><span class="fcheck">✔</span><span><b>Treatment:</b> Naturally dried and ground for maximum nutrient
+                retention.</span></li>
+            <li><span class="fcheck">✔</span><span><b>Composition:</b> 100% naturally dried Spirulina algae
+                powder.</span></li>
           </ul>
-          <div class="star-rating" data-product="Nutragreen Family Wellness Pack" role="radiogroup" aria-label="Rate Family Wellness Pack">
-            <button class="star" data-value="1" aria-label="1 star">★</button>
-            <button class="star" data-value="2" aria-label="2 stars">★</button>
-            <button class="star" data-value="3" aria-label="3 stars">★</button>
-            <button class="star" data-value="4" aria-label="4 stars">★</button>
-            <button class="star" data-value="5" aria-label="5 stars">★</button>
-            <span class="rating-msg"></span>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">🍽️</div>
+          <h3>Nutritional Value / 100g</h3>
+          <span class="feature-rule"></span>
+          <ul class="feature-list">
+            <li><span class="fcheck">✔</span><span><b>Proteins:</b> 60 g</span></li>
+            <li><span class="fcheck">✔</span><span><b>Carbohydrates:</b> 20 g</span></li>
+            <li><span class="fcheck">✔</span><span><b>Energy:</b> 290 Kcal</span></li>
+            <li><span class="fcheck">✔</span><span><b>Calcium:</b> 150 mg</span></li>
+            <li><span class="fcheck">✔</span><span><b>Iron:</b> 28 mg</span></li>
+            <li><span class="fcheck">✔</span><span><b>Total Sugar:</b> Nil</span></li>
+          </ul>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon">✨</div>
+          <h3>Additional Highlights</h3>
+          <span class="feature-rule"></span>
+          <ul class="feature-list">
+            <li><span class="fcheck">✔</span><span><b>Eggless:</b> Suitable for vegetarians and vegans.</span></li>
+            <li><span class="fcheck">✔</span><span><b>Over the Counter:</b> Can be taken without a doctor's
+                prescription.</span></li>
+            <li><span class="fcheck">✔</span><span><b>Vegan &amp; Gluten-Free:</b> No artificial colours or
+                preservatives.</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Reviews</span>
+        <h2>What our customers say</h2>
+      </div>
+      <div class="testimonial-wrap" data-reveal>
+        <div class="testimonial-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"I feel more active since I started spirulina. Simple daily habit, real results."</p>
+            <strong>Anjali R.</strong><span>Working professional</span>
           </div>
-          <button class="p-enquire" data-product="Nutragreen Family Wellness Pack">Enquire on WhatsApp</button>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"Helped my digestion and gave me steady energy through the day."</p>
+            <strong>Rohit S.</strong><span>Fitness enthusiast</span>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★☆</div>
+            <p>"Easy to take, no strange taste issues, and my family loves it too."</p>
+            <strong>Meera K.</strong><span>Homemaker</span>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"As a senior citizen, I wanted natural support for immunity. This works well for me."</p>
+            <strong>Suresh P.</strong><span>Retired teacher</span>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p>"Clean ingredients and genuine quality. Exactly what I look for in a supplement."</p>
+            <strong>Divya N.</strong><span>Nutrition-conscious buyer</span>
+          </div>
         </div>
-      </article>
-
+        <div class="testi-controls">
+          <button id="testiPrev" aria-label="Previous review">&#8592;</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button id="testiNext" aria-label="Next review">&#8594;</button>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= KEY FEATURES & BENEFITS ================= -->
-<section class="section features" id="features">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Specifications</span>
-      <h2>Key Features and Benefits</h2>
-    </div>
-    <div class="feature-grid">
+  <!-- ================= INQUIRY ================= -->
+  <section class="section inquiry" id="inquiry">
+    <div class="container inquiry-grid">
 
-      <div class="feature-card" data-reveal>
-        <div class="feature-icon">🧬</div>
-        <h3>Product Composition</h3>
-        <span class="feature-rule"></span>
-        <ul class="feature-list">
-          <li><span class="fcheck">✔</span><span><b>Strength:</b> Made with pure and authentic Spirulina powder, cultivated in a pristine, pollution-free environment.</span></li>
-          <li><span class="fcheck">✔</span><span><b>Treatment:</b> Naturally dried and ground for maximum nutrient retention.</span></li>
-          <li><span class="fcheck">✔</span><span><b>Composition:</b> 100% naturally dried Spirulina algae powder.</span></li>
+      <!-- ---- Left column: copy, contact details, WhatsApp, Instagram QR ---- -->
+      <div class="inquiry-copy" data-reveal>
+
+        <span class="eyebrow">Inquiry</span>
+        <h2>Start your Spirulina journey</h2>
+        <p class="section-sub">Send us a quick message. Our team will reach out with details, pricing and samples.</p>
+
+        <!-- Contact details -->
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24">
+              <path fill="currentColor"
+                d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1Z" />
+            </svg>
+            <span>+91-9404769675</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24">
+              <path fill="currentColor" d="M4 4h16v16H4Zm0 0 8 8 8-8" />
+            </svg>
+            <span>nutragreenwellness@gmail.com</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24">
+              <path fill="currentColor"
+                d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z" />
+            </svg>
+            <span>India</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none" />
+            </svg>
+            <a href="https://instagram.com/nutragreen.spirulina" target="_blank"
+              rel="noopener">@nutragreen.spirulina</a>
+          </li>
         </ul>
+
+        <!-- WhatsApp quick-chat CTA -->
+        <a href="https://wa.me/919404769675" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          Chat on WhatsApp
+        </a>
+
+        <!-- Instagram QR card -->
+        <!-- <div class="qr-card">
+          <img src="images/instagram-qr.png" alt="Scan to follow Nutragreen Spirulina on Instagram" class="qr-img">
+          <div class="qr-info">
+            <span class="qr-label">Follow us on Instagram</span>
+            <a href="https://instagram.com/nutragreen.spirulina" target="_blank" rel="noopener"
+              class="qr-handle">@nutragreen.spirulina</a>
+            <span class="qr-hint">Scan the QR code with your camera</span>
+          </div>
+        </div> -->
+        <!-- Instagram QR banner -->
+        <div class="qr-card">
+          <div class="qr-text">
+            <span class="qr-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none" />
+              </svg>
+              Instagram
+            </span>
+            <p class="qr-title">Follow @nutragreen.spirulina</p>
+            <p class="qr-hint">Scan the code or tap it to open our profile.</p>
+          </div>
+          <a href="https://instagram.com/nutragreen.spirulina" target="_blank" rel="noopener" class="qr-frame">
+            <img src="images/instagram-qr.png" alt="Scan to follow Nutragreen Spirulina on Instagram" class="qr-img">
+          </a>
+        </div>
+
       </div>
 
-      <div class="feature-card" data-reveal>
-        <div class="feature-icon">🍽️</div>
-        <h3>Nutritional Value / 100g</h3>
-        <span class="feature-rule"></span>
-        <ul class="feature-list">
-          <li><span class="fcheck">✔</span><span><b>Proteins:</b> 60 g</span></li>
-          <li><span class="fcheck">✔</span><span><b>Carbohydrates:</b> 20 g</span></li>
-          <li><span class="fcheck">✔</span><span><b>Energy:</b> 290 Kcal</span></li>
-          <li><span class="fcheck">✔</span><span><b>Calcium:</b> 150 mg</span></li>
-          <li><span class="fcheck">✔</span><span><b>Iron:</b> 28 mg</span></li>
-          <li><span class="fcheck">✔</span><span><b>Total Sugar:</b> Nil</span></li>
-        </ul>
-      </div>
+      <!-- ---- Right column: inquiry form ---- -->
+      <form class="inquiry-form" id="inquiryForm" data-reveal novalidate>
 
-      <div class="feature-card" data-reveal>
-        <div class="feature-icon">✨</div>
-        <h3>Additional Highlights</h3>
-        <span class="feature-rule"></span>
-        <ul class="feature-list">
-          <li><span class="fcheck">✔</span><span><b>Eggless:</b> Suitable for vegetarians and vegans.</span></li>
-          <li><span class="fcheck">✔</span><span><b>Over the Counter:</b> Can be taken without a doctor's prescription.</span></li>
-          <li><span class="fcheck">✔</span><span><b>Vegan &amp; Gluten-Free:</b> No artificial colours or preservatives.</span></li>
-        </ul>
-      </div>
+        <div class="form-row">
+          <div class="field">
+            <input type="text" id="fName" name="name" required placeholder=" ">
+            <label for="fName">Full name</label>
+            <span class="error-msg">Please enter your name</span>
+          </div>
+          <div class="field">
+            <input type="tel" id="fPhone" name="phone" required placeholder=" " pattern="[0-9]{10}">
+            <label for="fPhone">Phone number</label>
+            <span class="error-msg">Enter a valid 10-digit number</span>
+          </div>
+        </div>
 
-    </div>
-  </div>
-</section>
-
-<!-- ================= REVIEWS ================= -->
-<section class="section reviews" id="reviews">
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <span class="eyebrow">Reviews</span>
-      <h2>What our customers say</h2>
-    </div>
-    <div class="testimonial-wrap" data-reveal>
-      <div class="testimonial-track" id="testiTrack">
-        <div class="testi-card">
-          <div class="stars">★★★★★</div>
-          <p>"I feel more active since I started spirulina. Simple daily habit, real results."</p>
-          <strong>Anjali R.</strong><span>Working professional</span>
-        </div>
-        <div class="testi-card">
-          <div class="stars">★★★★★</div>
-          <p>"Helped my digestion and gave me steady energy through the day."</p>
-          <strong>Rohit S.</strong><span>Fitness enthusiast</span>
-        </div>
-        <div class="testi-card">
-          <div class="stars">★★★★☆</div>
-          <p>"Easy to take, no strange taste issues, and my family loves it too."</p>
-          <strong>Meera K.</strong><span>Homemaker</span>
-        </div>
-        <div class="testi-card">
-          <div class="stars">★★★★★</div>
-          <p>"As a senior citizen, I wanted natural support for immunity. This works well for me."</p>
-          <strong>Suresh P.</strong><span>Retired teacher</span>
-        </div>
-        <div class="testi-card">
-          <div class="stars">★★★★★</div>
-          <p>"Clean ingredients and genuine quality. Exactly what I look for in a supplement."</p>
-          <strong>Divya N.</strong><span>Nutrition-conscious buyer</span>
-        </div>
-      </div>
-      <div class="testi-controls">
-        <button id="testiPrev" aria-label="Previous review">&#8592;</button>
-        <div class="testi-dots" id="testiDots"></div>
-        <button id="testiNext" aria-label="Next review">&#8594;</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= INQUIRY ================= -->
-<section class="section inquiry" id="inquiry">
-  <div class="container inquiry-grid">
-    <div class="inquiry-copy" data-reveal>
-      <span class="eyebrow">Inquiry</span>
-      <h2>Start your Spirulina journey</h2>
-      <p class="section-sub">Send us a quick message. Our team will reach out with details, pricing and samples.</p>
-      <ul class="contact-list">
-        <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11 11 0 0 0 3.5.56 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11 11 0 0 0 .56 3.5 1 1 0 0 1-.25 1Z"/></svg><span>+91-9404769675</span></li>
-        <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h16v16H4Zm0 0 8 8 8-8"/></svg><span>nutragreenwellness@gmail.com</span></li>
-        <li><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg><span>India</span></li>
-      </ul>
-      <a href="https://wa.me/919404769675" target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
-    </div>
-
-    <form class="inquiry-form" id="inquiryForm" data-reveal novalidate>
-      <div class="form-row">
         <div class="field">
-          <input type="text" id="fName" name="name" required placeholder=" ">
-          <label for="fName">Full name</label>
-          <span class="error-msg">Please enter your name</span>
+          <input type="email" id="fEmail" name="email" required placeholder=" ">
+          <label for="fEmail">Email address</label>
+          <span class="error-msg">Enter a valid email</span>
         </div>
-        <div class="field">
-          <input type="tel" id="fPhone" name="phone" required placeholder=" " pattern="[0-9]{10}">
-          <label for="fPhone">Phone number</label>
-          <span class="error-msg">Enter a valid 10-digit number</span>
-        </div>
-      </div>
-      <div class="field">
-        <input type="email" id="fEmail" name="email" required placeholder=" ">
-        <label for="fEmail">Email address</label>
-        <span class="error-msg">Enter a valid email</span>
-      </div>
-      <div class="form-row">
-        <div class="field">
-          <select id="fProduct" name="product" required>
-            <option value="" disabled selected></option>
-            <option>Nutragreen Spirulina Tablets</option>
-            <option>Nutragreen Spirulina Powder</option>
-            <option>Nutragreen Spirulina Capsules</option>
-            <option>Nutragreen Family Wellness Pack</option>
-          </select>
-          <label for="fProduct" class="select-label">Product of interest</label>
-          <span class="error-msg">Please select a product</span>
-        </div>
-        <div class="field">
-          <input type="text" id="fCity" name="city" required placeholder=" ">
-          <label for="fCity">City</label>
-          <span class="error-msg">Please enter your city</span>
-        </div>
-      </div>
-      <div class="field">
-        <textarea id="fMsg" name="message" rows="3" placeholder=" "></textarea>
-        <label for="fMsg">Message (optional)</label>
-      </div>
-      <button type="submit" class="btn btn-primary btn-block">
-        <span class="btn-text">Send Inquiry</span>
-        <svg class="btn-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M4 12l6 6L20 6"/></svg>
-      </button>
-      <p class="form-success" id="formSuccess">Thank you! Your inquiry has been received. We'll contact you shortly.</p>
-    </form>
-  </div>
-</section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="footer">
-  <div class="container footer-grid">
-    <div>
-      <span class="brand-text light">Nutragreen<em>Spirulina</em></span>
-      <p>Natural spirulina superfood for everyday wellness.</p>
-    </div>
-    <div>
-      <h4>Quick Links</h4>
-      <a href="#home">Home</a>
-      <a href="#about">About Us</a>
-      <a href="#products">Products</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#inquiry">Inquiry</a>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <p>+91-9404769675</p>
-      <p>nutragreenwellness@gmail.com</p>
-      <p>India</p>
-    </div>
-  </div>
-  <p class="disclaimer">Nutragreen Spirulina is a dietary supplement, not a medicine. Do not exceed the recommended daily dose. Consult your physician if you have a medical condition.</p>
-  <p class="copyright">© 2026 Nutragreen Spirulina. All rights reserved.</p>
-</footer>
+        <div class="form-row">
+          <div class="field">
+            <select id="fProduct" name="product" required>
+              <option value="" disabled selected></option>
+              <option>Nutragreen Spirulina Tablets</option>
+              <option>Nutragreen Spirulina Powder</option>
+              <option>Nutragreen Spirulina Capsules</option>
+              <option>Nutragreen Family Wellness Pack</option>
+            </select>
+            <label for="fProduct" class="select-label">Product of interest</label>
+            <span class="error-msg">Please select a product</span>
+          </div>
+          <div class="field">
+            <input type="text" id="fCity" name="city" required placeholder=" ">
+            <label for="fCity">City</label>
+            <span class="error-msg">Please enter your city</span>
+          </div>
+        </div>
 
-<button id="backToTop" class="back-to-top" aria-label="Back to top">
-  <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 4l-8 8h5v8h6v-8h5Z"/></svg>
-</button>
+        <div class="field">
+          <textarea id="fMsg" name="message" rows="3" placeholder=" "></textarea>
+          <label for="fMsg">Message (optional)</label>
+        </div>
 
-<script src="script.js"></script>
+        <button type="submit" class="btn btn-primary btn-block">
+          <span class="btn-text">Send Inquiry</span>
+          <svg class="btn-check" viewBox="0 0 24 24">
+            <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+              d="M4 12l6 6L20 6" />
+          </svg>
+        </button>
+
+        <p class="form-success" id="formSuccess">Thank you! Your inquiry has been received. We'll contact you shortly.
+        </p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-text light">Nutragreen<em>Spirulina</em></span>
+        <p>Natural spirulina superfood for everyday wellness.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#inquiry">Inquiry</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>+91-9404769675</p>
+        <p>nutragreenwellness@gmail.com</p>
+        <p>India</p>
+      </div>
+    </div>
+    <p class="disclaimer">Nutragreen Spirulina is a dietary supplement, not a medicine. Do not exceed the recommended
+      daily dose. Consult your physician if you have a medical condition.</p>
+    <p class="copyright">© 2026 Nutragreen Spirulina. All rights reserved.</p>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 4l-8 8h5v8h6v-8h5Z" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
 </body>
+
 </html>

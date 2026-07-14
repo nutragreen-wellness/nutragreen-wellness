@@ -139,43 +139,65 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ---------- FORM VALIDATION ---------- */
-  const form = document.getElementById('inquiryForm');
-  const nameField = document.getElementById('fName');
-  const phoneField = document.getElementById('fPhone');
-  const emailField = document.getElementById('fEmail');
-  const cityField = document.getElementById('fCity');
+const form = document.getElementById('inquiryForm');
+const nameField = document.getElementById('fName');
+const phoneField = document.getElementById('fPhone');
+const emailField = document.getElementById('fEmail');
+const cityField = document.getElementById('fCity');
+const msgField = document.getElementById('fMsg');
 
-  function validateField(input, testFn) {
-    const wrap = input.closest('.field');
-    const ok = testFn(input.value.trim());
-    wrap.classList.toggle('invalid', !ok);
+function validateField(input, testFn) {
+  const wrap = input.closest('.field');
+  const ok = testFn(input.value.trim());
+  wrap.classList.toggle('invalid', !ok);
+  return ok;
+}
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const validName = validateField(nameField, v => v.length > 1);
+  const validPhone = validateField(phoneField, v => /^[0-9]{10}$/.test(v));
+  const validEmail = validateField(emailField, v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
+  const validCity = validateField(cityField, v => v.length > 1);
+  const validProduct = (() => {
+    const ok = productSelect.value !== '';
+    productSelect.closest('.field').classList.toggle('invalid', !ok);
     return ok;
-  }
+  })();
 
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const validName = validateField(nameField, v => v.length > 1);
-    const validPhone = validateField(phoneField, v => /^[0-9]{10}$/.test(v));
-    const validEmail = validateField(emailField, v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v));
-    const validCity = validateField(cityField, v => v.length > 1);
-    const validProduct = (() => {
-      const ok = productSelect.value !== '';
-      productSelect.closest('.field').classList.toggle('invalid', !ok);
-      return ok;
-    })();
+  if (validName && validPhone && validEmail && validCity && validProduct) {
 
-    if (validName && validPhone && validEmail && validCity && validProduct) {
-      form.classList.add('sent');
-      form.querySelector('.btn-block').disabled = true;
-      setTimeout(() => {
-        form.reset();
-        form.classList.remove('sent');
-        form.querySelector('.btn-block').disabled = false;
-        productSelect.classList.remove('filled');
-        document.querySelectorAll('.field.invalid').forEach(f => f.classList.remove('invalid'));
-      }, 4000);
+    // Build a readable WhatsApp message from the form values
+    const lines = [
+      'Hi, I would like to enquire about Nutragreen Spirulina.',
+      `Name: ${nameField.value.trim()}`,
+      `Phone: ${phoneField.value.trim()}`,
+      `Email: ${emailField.value.trim()}`,
+      `Product: ${productSelect.value}`,
+      `City: ${cityField.value.trim()}`
+    ];
+    if (msgField.value.trim()) {
+      lines.push(`Message: ${msgField.value.trim()}`);
     }
-  });
+    const whatsappMessage = lines.join('\n');
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    form.classList.add('sent');
+    form.querySelector('.btn-block').disabled = true;
+
+    // Open WhatsApp with the pre-filled inquiry
+    window.open(whatsappUrl, '_blank', 'noopener');
+
+    setTimeout(() => {
+      form.reset();
+      form.classList.remove('sent');
+      form.querySelector('.btn-block').disabled = false;
+      productSelect.classList.remove('filled');
+      document.querySelectorAll('.field.invalid').forEach(f => f.classList.remove('invalid'));
+    }, 4000);
+  }
+});
+
 
   /* ---------- STAR RATING ---------- */
   document.querySelectorAll('.star-rating').forEach(widget => {

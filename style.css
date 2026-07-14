@@ -192,7 +192,7 @@ button{ font-family:inherit; cursor:pointer; border:none; background:none; }
 .equiv-card p{ margin:0; font-size:.76rem; color:var(--ink-soft); }
 
 /* ============ HEALTH BENEFITS (info cards, no CTA) ============ */
-.benefits{ background: linear-gradient(180deg, var(--surface), var(--bg)); }
+/* .benefits{ background: linear-gradient(180deg, var(--surface), var(--bg)); }
 .benefit-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:22px; }
 .benefit-card{
   background:var(--surface); border-radius:var(--radius); padding:0 0 22px; text-align:left;
@@ -216,7 +216,44 @@ button{ font-family:inherit; cursor:pointer; border:none; background:none; }
 .photo-8{ background: linear-gradient(135deg,#2FB6A3,#1B5E42); }
 .benefit-info{ padding:0 22px; }
 .benefit-card h3{ font-family:var(--font-display); font-weight:600; font-size:1.05rem; margin:0 0 6px; }
-.benefit-card p{ color:var(--ink-soft); font-size:.86rem; margin:0; }
+.benefit-card p{ color:var(--ink-soft); font-size:.86rem; margin:0; } */
+
+/* ============ HEALTH BENEFITS (photo cards) ============ */
+.benefits{ background: linear-gradient(180deg, var(--surface), var(--bg)); }
+.benefit-grid{ display:grid; grid-template-columns: repeat(4, 1fr); gap:26px; }
+.benefit-card{
+  background:var(--surface); border-radius:var(--radius); overflow:hidden; text-align:left;
+  box-shadow: var(--shadow); transition: transform .35s ease, box-shadow .35s ease; border:1px solid var(--line);
+  display:flex; flex-direction:column;
+}
+.benefit-card:hover{ transform: translateY(-8px); box-shadow: 0 30px 50px -20px rgba(16,36,28,0.35); }
+
+.benefit-photo{
+  position:relative; width:100%; aspect-ratio: 2 / 3; overflow:hidden; background: var(--bg);
+}
+.benefit-photo img{
+  width:100%; height:100%; object-fit:cover; display:block; transition: transform .5s ease;
+}
+.benefit-card:hover .benefit-photo img{ transform: scale(1.07); }
+.benefit-photo::after{
+  content:""; position:absolute; inset:auto 0 0 0; height:45%;
+  background: linear-gradient(180deg, transparent, rgba(16,36,28,0.55));
+  pointer-events:none;
+}
+.benefit-tag{
+  position:absolute; top:14px; left:14px; z-index:2; font-family: var(--font-mono); font-size:.7rem;
+  font-weight:700; color:#fff; background: rgba(27,94,66,0.55); backdrop-filter: blur(4px);
+  padding:4px 10px; border-radius:100px; letter-spacing:.06em;
+}
+
+.benefit-info{ padding:18px 20px 22px; flex:1; display:flex; flex-direction:column; }
+.benefit-card h3{ font-family:var(--font-display); font-weight:600; font-size:1.05rem; margin:0 0 6px; }
+.benefit-card p{ color:var(--ink-soft); font-size:.86rem; margin:0; line-height:1.5; }
+
+/* responsive (already in your file) */
+@media (max-width: 980px){ .benefit-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 720px){ .benefit-grid{ grid-template-columns: 1fr; } }
+
 
 /* ============ PRODUCTS (full product-info cards) ============ */
 .products{ background: var(--bg); }
@@ -407,4 +444,83 @@ button{ font-family:inherit; cursor:pointer; border:none; background:none; }
 
 @media (prefers-reduced-motion: reduce){
   *{ animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* INSTAGRAM HANDLE  */
+/* ============ INSTAGRAM QR BANNER ============ */
+.qr-card{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  width: 100%;
+  margin-top: 26px;
+  padding: 18px 26px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(27,94,66,0.07), rgba(47,182,163,0.12));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.qr-card:hover{ transform: translateY(-4px); box-shadow: 0 26px 44px -20px rgba(16,36,28,0.3); }
+
+.qr-text{
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.qr-pill{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  font-family: var(--font-mono);
+  font-size: .68rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: rgba(27,94,66,0.1);
+  padding: 5px 12px;
+  border-radius: 100px;
+  margin-bottom: 8px;
+}
+.qr-pill svg{ width: 13px; height: 13px; }
+.qr-title{
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ink);
+  margin: 0 0 3px;
+}
+.qr-hint{
+  font-size: .78rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.qr-frame{
+  flex: 0 0 auto;
+  width: 76px;
+  height: 76px;
+  border-radius: 14px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 22px -10px rgba(16,36,28,0.3);
+  transition: transform .3s ease;
+}
+.qr-frame:hover{ transform: scale(1.06) rotate(-2deg); }
+.qr-img{ width: 100%; height: 100%; object-fit: contain; }
+
+/* Mobile only — stacks and centers below 720px */
+@media (max-width: 720px){
+  .qr-card{ flex-direction: column; text-align: center; }
+  .qr-text{ align-items: center; }
+  .qr-pill{ margin-left: auto; margin-right: auto; }
 }
